@@ -26,3 +26,7 @@ def test_validar_pedido_quantidade_invalida():
 # TESTE ERRADO PROPOSITAL (vai falhar)
 def test_erro_proposital():
     assert calcular_total(2, 5) == 11  # errado de propósito
+
+
+def test_valor_unitario_invalido():
+    assert validar_pedido("Lanche", 1, 0) == "Pedido inválido"
